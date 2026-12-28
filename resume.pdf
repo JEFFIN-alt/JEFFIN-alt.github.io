@@ -1,0 +1,86 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3050 >>
+stream
+BT /F1 9 Tf 40 805 Td 12.5 TL
+(JEFFIN MATHEW) Tj T*
+(Final-Year B.Tech AI & Data Science Student | AI Engineering Intern Applicant - Agentic Workflows) Tj T*
+(Kerala, India - available for remote work | +91 9778381763 | jeffinmathew453@gmail.com) Tj T*
+(linkedin.com/in/jeffin-mathew-496a82337 | github.com/JEFFIN-alt) Tj T*
+() Tj T*
+(PROFILE) Tj T*
+(Final-year B.Tech AI & Data Science student at Vimal Jyothi Engineering College, Kannur, graduating 2027. I) Tj T*
+(build practical AI) Tj T*
+(systems, most recently AEGIS - a personal AI assistant designed around guardrails and human approval rather) Tj T*
+(than) Tj T*
+(unchecked automation. I am strengthening my Python fundamentals daily and learn new frameworks fast through) Tj T*
+(building and) Tj T*
+(testing real projects.) Tj T*
+() Tj T*
+(PROJECTS) Tj T*
+(AEGIS - Personal AI Assistant with Proposal/Approval Safety Architecture) Tj T*
+(Python, LLM APIs - github.com/JEFFIN-alt/AEGIS) Tj T*
+(- Designed a human-in-the-loop workflow: the assistant proposes actions and executes only after explicit) Tj T*
+(user approval -) Tj T*
+(  the same guardrail idea behind shadow-mode and evaluation-driven agent deployment.) Tj T*
+(- Built memory, reminders and web search into the assistant, working with LLM APIs and multi-step task) Tj T*
+(flows.) Tj T*
+(- Focused on checking outputs and keeping a human in control, not just calling the model.) Tj T*
+(AquaFlow - AI Multi-Reservoir Water Management & Flood Prevention \(final-year project\)) Tj T*
+(Python, LSTM, forecasting and decision support - github.com/JEFFIN-alt) Tj T*
+(- Multi-reservoir inflow forecasting and release decision support for four interconnected reservoirs,) Tj T*
+(presented as a) Tj T*
+(  decision-support prototype.) Tj T*
+(- Paper accepted at ICMOTARSS 2027.) Tj T*
+(Other project exposure) Tj T*
+(- LSTM-based sensor anomaly detection, OpenCV attendance system, PPO spacecraft-landing agent \(AutoLand-RL\),) Tj T*
+(and a) Tj T*
+(  legal-document RAG system.) Tj T*
+() Tj T*
+(SKILLS \(PROJECT EXPOSURE\)) Tj T*
+(Programming & tools: Python \(currently strengthening fundamentals\), SQL, Flask, Git/GitHub, Streamlit) Tj T*
+(ML / data: TensorFlow/Keras, scikit-learn, Pandas, NumPy, OpenCV, LSTM models) Tj T*
+(LLM / agents: LLM API integration, proposal/approval guardrails, memory and reminder workflows, web search) Tj T*
+(tooling) Tj T*
+() Tj T*
+(INTERNSHIP EXPERIENCE) Tj T*
+(Machine Learning Intern - Neovent Innovations         Jun 2025 - Jul 2025) Tj T*
+(- Preprocessed real-world datasets and engineered features for supervised learning workflows.) Tj T*
+(- Implemented, trained and evaluated supervised learning models.) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(B.Tech in Artificial Intelligence & Data Science - Vimal Jyothi Engineering College, Kannur, Kerala) Tj T*
+(2023 - 2027) Tj T*
+(\(expected\)) Tj T*
+(CGPA: 6.83 | 12th: 82.4% | 10th: 93% | No active backlogs) Tj T*
+() Tj T*
+(AVAILABILITY) Tj T*
+(Based in Kerala and fully available for remote work; open to relocation for a full-time conversion.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000338 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3440
+%%EOF

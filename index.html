@@ -53,12 +53,18 @@ footer a{margin-left:20px;font-weight:600}footer a:hover{color:var(--ink)}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:640px){nav .links a{margin-left:14px;font-size:.88rem}.row{grid-template-columns:1fr auto}.num{display:none}.tl{grid-template-columns:1fr;gap:6px}.hero{padding:56px 0}}
+
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 28s linear infinite;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:var(--muted)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22c55e;margin-right:8px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.4)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
 </style></head><body>
 <nav><div class="wrap"><a class="logo" href="#">Jeffin Mathew</a>
 <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="wrap">
-<div class="meta"><span>Portfolio</span><span>©2026</span></div>
+<div class="meta"><span><span class="dot"></span>Open to internships</span><span>©2026</span></div>
 <h1>Jeffin<span class="thin">Mathew</span></h1>
 <div class="role">
 <h2>AI &amp; Data Science</h2>
@@ -70,6 +76,7 @@ footer a{margin-left:20px;font-weight:600}footer a:hover{color:var(--ink)}
 <a class="btn" href="https://github.com/JEFFIN-alt" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 </div></header>
+<div class="marquee"><div>Machine Learning &nbsp;·&nbsp; LLM Applications &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Data Science &nbsp;·&nbsp; Space &amp; Defence Tech &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; LLM Applications &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Data Science &nbsp;·&nbsp; Space &amp; Defence Tech &nbsp;·&nbsp; </div></div>
 
 <section id="about" class="reveal"><div class="wrap">
 <p class="label">/ About</p>

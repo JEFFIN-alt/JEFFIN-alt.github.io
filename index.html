@@ -1,169 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jeffin Mathew — AI & Data Science</title>
 <meta name="description" content="Jeffin Mathew, final-year B.Tech AI & Data Science student building practical AI systems — ML forecasting, LLM assistants, computer vision.">
 <style>
-:root{--bg:#0b0f17;--card:#121826;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--accent:#38bdf8;--accent2:#818cf8}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;background:rgba(11,15,23,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
-nav .logo{font-weight:700;color:var(--text)}
-nav .links a{color:var(--muted);margin-left:18px;font-size:.95rem}
-nav .links a:hover{color:var(--text);text-decoration:none}
-header{padding:90px 0 60px;text-align:left}
-.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
-h1{font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.1;margin:12px 0}
-h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{color:var(--muted);font-size:1.15rem;max-width:640px}
-.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;border:1px solid var(--line);color:var(--text)}
-.btn.primary{background:var(--accent);color:#06202e;border-color:var(--accent)}
-.btn:hover{text-decoration:none;opacity:.9}
-section{padding:56px 0}
-h2{font-size:1.8rem;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:border-color .2s}
-.card:hover{border-color:var(--accent)}
-.card h3{margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:.78rem;background:#1e293b;color:#cbd5e1;padding:3px 10px;border-radius:999px}
-.card .gh{display:inline-block;margin-top:16px;font-weight:600;font-size:.92rem}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{background:var(--card);border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-size:.95rem}
-.timeline{border-left:2px solid var(--line);padding-left:24px}
-.timeline .item{margin-bottom:28px;position:relative}
-.timeline .item::before{content:'';position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
-.timeline .when{color:var(--accent);font-size:.88rem;font-weight:600}
+:root{--bg:#070b14;--card:#101827;--line:#1e2a3f;--text:#e8eef7;--muted:#9fb0c3;--a:#38bdf8;--b:#818cf8;--c:#34d399}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--a);text-decoration:none}.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none}
+nav{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:15px 22px}
+.logo{font-weight:800;color:var(--text);font-size:1.05rem}.logo span{color:var(--a)}
+nav .links a{color:var(--muted);margin-left:20px;font-size:.95rem;transition:color .2s}nav .links a:hover{color:#fff}
+header{position:relative;padding:110px 0 70px;overflow:hidden}
+.eyebrow{display:inline-block;color:var(--a);border:1px solid rgba(56,189,248,.4);background:rgba(56,189,248,.08);padding:5px 14px;border-radius:999px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6.5vw,4.3rem);line-height:1.08;margin:20px 0;letter-spacing:-.02em}
+.grad{background:linear-gradient(92deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{color:var(--muted);font-size:1.18rem;max-width:660px}
+.btns{margin-top:32px;display:flex;gap:13px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:11px;font-weight:700;border:1px solid var(--line);color:var(--text);transition:transform .18s,box-shadow .18s;background:rgba(255,255,255,.03)}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:linear-gradient(92deg,var(--a),var(--b));color:#04121f;border:none;box-shadow:0 8px 28px rgba(56,189,248,.35)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:56px}
+.stat{background:linear-gradient(160deg,rgba(56,189,248,.10),rgba(129,140,248,.05));border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.stat b{display:block;font-size:1.7rem;background:linear-gradient(92deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.88rem}
+section{padding:64px 0}
+h2{font-size:2rem;margin-bottom:6px;letter-spacing:-.01em}h2::after{content:'';display:block;width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--a),var(--b));margin-top:10px}
+.sub{color:var(--muted);margin:14px 0 30px;max-width:760px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{position:relative;background:linear-gradient(165deg,#121d30,#0d1524);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .22s,border-color .22s,box-shadow .22s;overflow:hidden}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--a),var(--b),var(--c));opacity:0;transition:opacity .22s}
+.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.55);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card:hover::before{opacity:1}
+.icon{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:rgba(56,189,248,.12);margin-bottom:16px}
+.icon svg{width:24px;height:24px;stroke:var(--a);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin-bottom:9px;font-size:1.12rem}.card p{color:var(--muted);font-size:.96rem}
+.tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.78rem;font-weight:600;background:rgba(129,140,248,.14);color:#c7d2fe;padding:4px 11px;border-radius:999px;border:1px solid rgba(129,140,248,.25)}
+.gh{display:inline-block;margin-top:18px;font-weight:700;font-size:.93rem}.gh:hover{text-decoration:underline}
+.skills{display:flex;flex-wrap:wrap;gap:11px}
+.skill{background:linear-gradient(160deg,#142036,#0e1728);border:1px solid var(--line);padding:9px 18px;border-radius:999px;font-size:.96rem;font-weight:600;transition:transform .18s,border-color .18s}
+.skill:hover{transform:translateY(-2px);border-color:var(--a)}
+.timeline{border-left:2px solid var(--line);padding-left:26px;margin-top:8px}
+.timeline .item{margin-bottom:30px;position:relative}
+.timeline .item::before{content:'';position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 0 0 5px rgba(56,189,248,.15)}
+.when{color:var(--a);font-size:.88rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .timeline p{color:var(--muted)}
-.contact{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:48px 24px}
-footer{padding:32px 0;color:var(--muted);text-align:center;font-size:.9rem;border-top:1px solid var(--line)}
-@media(max-width:640px){nav .links a{margin-left:12px;font-size:.88rem}header{padding:60px 0 40px}}
-</style>
-</head>
-<body>
-<nav><div class="wrap">
-<a class="logo" href="#">Jeffin Mathew</a>
-<div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
-</div></nav>
+.contact{text-align:center;background:linear-gradient(150deg,rgba(56,189,248,.14),rgba(129,140,248,.10),rgba(52,211,153,.08));border:1px solid rgba(56,189,248,.35);border-radius:22px;padding:54px 26px}
+.contact h2::after{margin:10px auto 0}
+footer{padding:34px 0;color:var(--muted);text-align:center;font-size:.9rem;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){nav .links a{margin-left:12px;font-size:.87rem}header{padding:72px 0 48px}}
+</style></head><body>
+<nav><div class="wrap"><a class="logo" href="#">Jeffin<span>.</span>Mathew</a>
+<div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
-<header><div class="wrap">
+<header>
+<div class="glow" style="width:420px;height:420px;background:#0ea5e9;top:-140px;right:-80px"></div>
+<div class="glow" style="width:340px;height:340px;background:#6366f1;bottom:-160px;left:-100px"></div>
+<div class="wrap">
 <p class="eyebrow">AI &amp; Data Science · Kerala, India</p>
 <h1>Hi, I'm Jeffin.<br>I build <span class="grad">practical AI systems.</span></h1>
 <p class="tagline">Final-year B.Tech AI &amp; Data Science student (2027) working on ML forecasting, LLM assistants, and computer vision — with a special interest in space and defence technology.</p>
 <div class="btns">
-<a class="btn primary" href="#projects">View Projects</a>
-<a class="btn" href="resume.pdf" download>Download Resume</a>
+<a class="btn primary" href="#projects">View Projects ↓</a>
+<a class="btn" href="resume.pdf" download>⬇ Download Resume</a>
 <a class="btn" href="https://github.com/JEFFIN-alt" target="_blank" rel="noopener">GitHub</a>
+</div>
+<div class="stats">
+<div class="stat"><b>6+</b><span>AI projects built</span></div>
+<div class="stat"><b>400+</b><span>Tests in AEGIS</span></div>
+<div class="stat"><b>2027</b><span>Paper accepted · ICMOTARSS</span></div>
+<div class="stat"><b>93%</b><span>Class 10 score</span></div>
 </div>
 </div></header>
 
-<section id="about"><div class="wrap">
+<section id="about" class="reveal"><div class="wrap">
 <h2>About</h2>
 <p class="sub">I'm a final-year B.Tech student in Artificial Intelligence &amp; Data Science at Vimal Jyothi Engineering College, Kannur, graduating in 2027. I learn by building — from reservoir flood-forecasting models and a safety-first personal AI assistant to spacecraft landing with reinforcement learning. I'm looking for internships and fresher roles in AI/ML and data, open to Kochi, Bengaluru, Chennai, Hyderabad, and remote.</p>
 </div></section>
 
 <section id="projects"><div class="wrap">
-<h2>Projects</h2>
-<p class="sub">Selected work — full code on GitHub.</p>
+<h2 class="reveal">Projects</h2><p class="sub reveal">Selected work — full code on GitHub.</p>
 <div class="grid">
-
-<div class="card">
-<h3>AquaFlow — AI Water Management</h3>
-<p>Multi-reservoir water management and flood-prevention decision support: LSTM + GNN inflow forecasting, MPC-based release decisions, and ESP32 sensor/servo hardware. Conference paper accepted at ICMOTARSS 2027.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3c3 4.5 6 7.8 6 11a6 6 0 1 1-12 0c0-3.2 3-6.5 6-11z"/></svg></div>
+<h3>AquaFlow — AI Water Management</h3><p>Multi-reservoir water management and flood-prevention decision support: LSTM + GNN inflow forecasting, MPC-based release decisions, and ESP32 sensor/servo hardware. Conference paper accepted at ICMOTARSS 2027.</p>
 <div class="tags"><span class="tag">Python</span><span class="tag">LSTM</span><span class="tag">GNN</span><span class="tag">MPC</span><span class="tag">ESP32</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/AI-BASED-MULTI-RESERVOIR-WATER-MANAGEMENT-AND-FLOOD-PREVENTION-SYSTEM" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/AI-BASED-MULTI-RESERVOIR-WATER-MANAGEMENT-AND-FLOOD-PREVENTION-SYSTEM" target="_blank" rel="noopener">View on GitHub →</a></div>
 
-<div class="card">
-<h3>AEGIS — Personal AI Assistant</h3>
-<p>Local-first personal assistant built around a proposal/approval safety architecture: the AI suggests, deterministic Python decides. LLM APIs via OpenRouter, 400+ tests.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+<h3>AEGIS — Personal AI Assistant</h3><p>Local-first personal assistant built around a proposal/approval safety architecture: the AI suggests, deterministic Python decides. LLM APIs via OpenRouter, 400+ tests.</p>
 <div class="tags"><span class="tag">Python</span><span class="tag">LLM APIs</span><span class="tag">Safety Architecture</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/AEGIS" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/AEGIS" target="_blank" rel="noopener">View on GitHub →</a></div>
 
-<div class="card">
-<h3>AutoLand-RL — Spacecraft Landing</h3>
-<p>Autonomous spacecraft landing with deep reinforcement learning (PPO): precision control and adaptive navigation under varying gravitational conditions.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 15c5-4 7-9 7-13-4 0-9 2-13 7l-3 7 7-3z"/><circle cx="14" cy="8" r="2"/></svg></div>
+<h3>AutoLand-RL — Spacecraft Landing</h3><p>Autonomous spacecraft landing with deep reinforcement learning (PPO): precision control and adaptive navigation under varying gravitational conditions.</p>
 <div class="tags"><span class="tag">Reinforcement Learning</span><span class="tag">PPO</span><span class="tag">Python</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/AutoLand-RL" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/AutoLand-RL" target="_blank" rel="noopener">View on GitHub →</a></div>
 
-<div class="card">
-<h3>Legal RAG System</h3>
-<p>Retrieval-augmented generation over legal documents, using Gemini for grounded question answering.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M9 12h6M9 16h6"/></svg></div>
+<h3>Legal RAG System</h3><p>Retrieval-augmented generation over legal documents, using Gemini for grounded question answering.</p>
 <div class="tags"><span class="tag">RAG</span><span class="tag">Gemini</span><span class="tag">Python</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/legal-rag-system" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/legal-rag-system" target="_blank" rel="noopener">View on GitHub →</a></div>
 
-<div class="card">
-<h3>LSTM Motor Anomaly Detection</h3>
-<p>Real-time motor anomaly detection with an LSTM model, Arduino, and multiple sensors.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div>
+<h3>LSTM Motor Anomaly Detection</h3><p>Real-time motor anomaly detection with an LSTM Autoencoder, Arduino multi-sensor data, and live monitoring dashboards.</p>
 <div class="tags"><span class="tag">LSTM</span><span class="tag">TensorFlow/Keras</span><span class="tag">Arduino</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/lstm-motor-anomaly-detection" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/lstm-motor-anomaly-detection" target="_blank" rel="noopener">View on GitHub →</a></div>
 
-<div class="card">
-<h3>Smart Attendance System</h3>
-<p>Face-recognition based attendance system built with OpenCV.</p>
+<div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.5"/><path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5"/></svg></div>
+<h3>Smart Attendance System</h3><p>Face-recognition based attendance system built with OpenCV LBPH and automated CSV reports.</p>
 <div class="tags"><span class="tag">OpenCV</span><span class="tag">Computer Vision</span><span class="tag">Python</span></div>
-<a class="gh" href="https://github.com/JEFFIN-alt/smart-attendance_system" target="_blank" rel="noopener">View on GitHub →</a>
-</div>
+<a class="gh" href="https://github.com/JEFFIN-alt/smart-attendance_system" target="_blank" rel="noopener">View on GitHub →</a></div>
+</div></div></section>
 
-</div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-<h2>Skills</h2>
-<p class="sub">Tools I use across my projects.</p>
+<section id="skills" class="reveal"><div class="wrap">
+<h2>Skills</h2><p class="sub">Tools I use across my projects.</p>
 <div class="skills">
-<span class="skill">Python</span><span class="skill">SQL</span><span class="skill">TensorFlow / Keras</span><span class="skill">scikit-learn</span><span class="skill">Pandas / NumPy</span><span class="skill">OpenCV</span><span class="skill">Flask</span><span class="skill">Streamlit</span><span class="skill">Git &amp; GitHub</span><span class="skill">LLM APIs</span>
-</div>
-</div></section>
+<span class="skill">Python</span><span class="skill">SQL</span><span class="skill">TensorFlow / Keras</span><span class="skill">scikit-learn</span><span class="skill">Pandas / NumPy</span><span class="skill">OpenCV</span><span class="skill">Flask</span><span class="skill">Streamlit</span><span class="skill">Git &amp; GitHub</span><span class="skill">LLM APIs</span><span class="skill">RAG</span><span class="skill">ESP32 / Arduino</span>
+</div></div></section>
 
-<section id="experience"><div class="wrap">
-<h2>Experience &amp; Education</h2>
-<p class="sub"></p>
+<section id="experience" class="reveal"><div class="wrap">
+<h2>Experience &amp; Education</h2><p class="sub"></p>
 <div class="timeline">
-<div class="item">
-<p class="when">Jun – Jul 2025</p>
-<h3>Machine Learning Intern — Neovent</h3>
-<p>Hands-on ML internship working with data and models in a product setting.</p>
-</div>
-<div class="item">
-<p class="when">2023 – 2027</p>
-<h3>B.Tech, AI &amp; Data Science</h3>
-<p>Vimal Jyothi Engineering College, Kannur, Kerala. GATE 2027 (Data Science &amp; AI) registered.</p>
-</div>
-<div class="item">
-<p class="when">School</p>
-<h3>Higher Secondary &amp; Secondary</h3>
-<p>Class 12: 82.4% · Class 10: 93%.</p>
-</div>
-</div>
-</div></section>
+<div class="item"><p class="when">Jun – Jul 2025</p><h3>Machine Learning Intern — Neovent Innovations</h3><p>Hands-on ML internship: data preprocessing, supervised-learning workflows, and model evaluation on industry datasets.</p></div>
+<div class="item"><p class="when">2023 – 2027</p><h3>B.Tech, AI &amp; Data Science</h3><p>Vimal Jyothi Engineering College, Chemperi, Kannur, Kerala.</p></div>
+<div class="item"><p class="when">School</p><h3>Higher Secondary &amp; Secondary</h3><p>Class 12 (GVHSS Kurumathur): 82.4% · Class 10 (THSLC): 93%.</p></div>
+</div></div></section>
 
-<section id="contact"><div class="wrap">
-<div class="contact">
-<h2>Let's talk</h2>
-<p class="sub">Open to AI/ML internships and fresher roles — Kochi, Bengaluru, Chennai, Hyderabad, or remote.</p>
+<section id="contact" class="reveal"><div class="wrap"><div class="contact">
+<h2>Let's talk</h2><p class="sub" style="margin-left:auto;margin-right:auto">Open to AI/ML internships and fresher roles — Kochi, Bengaluru, Chennai, Hyderabad, or remote.</p>
 <div class="btns" style="justify-content:center">
 <a class="btn primary" href="mailto:jeffinmathew453@gmail.com">Email Me</a>
 <a class="btn" href="https://www.linkedin.com/in/jeffin-mathew-496a82337" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/JEFFIN-alt" target="_blank" rel="noopener">GitHub</a>
-</div>
-</div>
-</div></section>
+</div></div></div></section>
 
-<footer><div class="wrap">© 2026 Jeffin Mathew · Built with plain HTML/CSS · Hosted on GitHub Pages</div></footer>
-</body>
-</html>
+<footer><div class="wrap">© 2026 Jeffin Mathew · Hosted on GitHub Pages</div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>

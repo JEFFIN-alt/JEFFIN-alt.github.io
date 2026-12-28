@@ -1,86 +1,80 @@
 %PDF-1.4
+% ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Length 3050 >>
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20261228164026+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261228164026+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Jeffin Mathew - Resume) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3306
+>>
 stream
-BT /F1 9 Tf 40 805 Td 12.5 TL
-(JEFFIN MATHEW) Tj T*
-(Final-Year B.Tech AI & Data Science Student | AI Engineering Intern Applicant - Agentic Workflows) Tj T*
-(Kerala, India - available for remote work | +91 9778381763 | jeffinmathew453@gmail.com) Tj T*
-(linkedin.com/in/jeffin-mathew-496a82337 | github.com/JEFFIN-alt) Tj T*
-() Tj T*
-(PROFILE) Tj T*
-(Final-year B.Tech AI & Data Science student at Vimal Jyothi Engineering College, Kannur, graduating 2027. I) Tj T*
-(build practical AI) Tj T*
-(systems, most recently AEGIS - a personal AI assistant designed around guardrails and human approval rather) Tj T*
-(than) Tj T*
-(unchecked automation. I am strengthening my Python fundamentals daily and learn new frameworks fast through) Tj T*
-(building and) Tj T*
-(testing real projects.) Tj T*
-() Tj T*
-(PROJECTS) Tj T*
-(AEGIS - Personal AI Assistant with Proposal/Approval Safety Architecture) Tj T*
-(Python, LLM APIs - github.com/JEFFIN-alt/AEGIS) Tj T*
-(- Designed a human-in-the-loop workflow: the assistant proposes actions and executes only after explicit) Tj T*
-(user approval -) Tj T*
-(  the same guardrail idea behind shadow-mode and evaluation-driven agent deployment.) Tj T*
-(- Built memory, reminders and web search into the assistant, working with LLM APIs and multi-step task) Tj T*
-(flows.) Tj T*
-(- Focused on checking outputs and keeping a human in control, not just calling the model.) Tj T*
-(AquaFlow - AI Multi-Reservoir Water Management & Flood Prevention \(final-year project\)) Tj T*
-(Python, LSTM, forecasting and decision support - github.com/JEFFIN-alt) Tj T*
-(- Multi-reservoir inflow forecasting and release decision support for four interconnected reservoirs,) Tj T*
-(presented as a) Tj T*
-(  decision-support prototype.) Tj T*
-(- Paper accepted at ICMOTARSS 2027.) Tj T*
-(Other project exposure) Tj T*
-(- LSTM-based sensor anomaly detection, OpenCV attendance system, PPO spacecraft-landing agent \(AutoLand-RL\),) Tj T*
-(and a) Tj T*
-(  legal-document RAG system.) Tj T*
-() Tj T*
-(SKILLS \(PROJECT EXPOSURE\)) Tj T*
-(Programming & tools: Python \(currently strengthening fundamentals\), SQL, Flask, Git/GitHub, Streamlit) Tj T*
-(ML / data: TensorFlow/Keras, scikit-learn, Pandas, NumPy, OpenCV, LSTM models) Tj T*
-(LLM / agents: LLM API integration, proposal/approval guardrails, memory and reminder workflows, web search) Tj T*
-(tooling) Tj T*
-() Tj T*
-(INTERNSHIP EXPERIENCE) Tj T*
-(Machine Learning Intern - Neovent Innovations         Jun 2025 - Jul 2025) Tj T*
-(- Preprocessed real-world datasets and engineered features for supervised learning workflows.) Tj T*
-(- Implemented, trained and evaluated supervised learning models.) Tj T*
-() Tj T*
-(EDUCATION) Tj T*
-(B.Tech in Artificial Intelligence & Data Science - Vimal Jyothi Engineering College, Kannur, Kerala) Tj T*
-(2023 - 2027) Tj T*
-(\(expected\)) Tj T*
-(CGPA: 6.83 | 12th: 82.4% | 10th: 93% | No active backlogs) Tj T*
-() Tj T*
-(AVAILABILITY) Tj T*
-(Based in Kerala and fully available for remote work; open to relocation for a full-time conversion.) Tj T*
-ET
-endstream
+Gau0E?$"^l&q/*0ka/uJgq[$eDe3:A?u2$W_ck!&Dj=\L0EtejM:IAe<8AY2B4_8N`uCNOiX-r@8U]*0])-R[-OW.DIngbI+3/JD`eiG,^*E&$Qc9-mNScG5$U`Yp`dKeMHt%80n]7V;p*R\ZJ]AW=3@?KNQlUE872?94d)QlamXBY<8)abTCBHKR;(uC5/8P`&SMsYURsB7%6p]licgbu=K&1tASXoF,C"O;1o_s)*j1f:*HZPrObV`jbfk\O?m<EeB/-K?VI0ZJ3X>,*<.u9R*#JRXsl-jQm.OmaS,a$bJdar:bMch4#[AY@uhsaU9UsgTYdARV?.[c*WE*Kt)/%I(C`>:;sdKje1JD2^P(67jfa9a\lpCX;O#XTp"=OtLlP';+A[Lgto5.[?WYLu5f.@]B+rS'0NmNo*:Kp*cD0itj/j_ZsI7;+bXYRC#+#bK3jmMQG>UmfoEqLN6'g*3Z-TW%mrk+X-Q^PE7HmmT,LbIS7C(4?s$<YtOsKh01KEH'*\/=W"GqVVil+0_t<(2bj&n#jq5n'M;\ngl0:J4E[JcME1MIPY'gDa;00d!4kBE5!E?Zlm]$=l=R0CFR5@R-ip05gR3sOLa(XNL7'1]9%"5p4I/%B1XGup.C3o5-hG`bc0H-?'8'_W04c'P(7BIXHI:dbVVJTZ1[7]D:ubM41\^]FLb,odZF)'%0q5>i$/;ua><VZnj6)>=fLTCht.1N"YE+hAo]'$W^VM3E@7eeq^s>?M?\\V/S.fAGV9\@R?Wt5Q[qTK>2B(;PY%J*^2-E<bf[S3hhk<,pRqq2Gg3WRWau42j4tb%THnJK-K"qp(O0WHc80bL.quAjk/u+S><,@J`tQG0Z:3k#\PK5K$Ff'i?^<J5?FT,L($3-K'j$)'M_qEc5#ct2?TF-9'ncD+:S%L,E'Ob2Od5NKW?2FR'e<C6O=B;7AR8>YQ;i\lWQId`Qg'A=WMQE]5"S\d$4LYG0e^s([PGTlZ$ksE+lmtco=Z8'n*mkP(rSWR6,)Y@DVNH["Du_3"TA@HdNF!M"Sn(qHoEfH57lML"rg2<`&Q)lo#!B^?OU-+KFDc@m$_/m/,o:97H[7=5;)6U(4E3L.r79_npH`qlK5(]nqKpLa`dW0+K+]7(K`##LLN#71._SeE,bBP52e'""28P*h?g0!W^7e192mt)YN2dHV$[&U.B49nTpO"(;&4]6U1$5S@.YL.=uWphjL-`</.WKP10S*c84:Qf=ik9rE3L-u(58&O$`?lT2r4`0]%7100oQ=lI:i("O-tTW6oKkA6h<m?]#mkUi()/_;PO/fpo9E?m`VLJf3P<5CRp3@ihmo0<b.VGU.a!SWW71-bJT&]fOm_J1OC>m54H:QojY:C;=Cm@dNtkKlB`o]kAl\qM/gR9XrMHQ%d`PPj.dEOojpWaZ(B:0j84S0rQB3Ll8$*;O/VfF;=COB]BoNeB(8!UKoicJ$$X)T\pV[Q"9*Yo?'dQXkeEKcZlgeQ]!7AA04k-5.YkD_J'^JdXp*bL?0X[3)in1h-!4$[gjhVAor6LRI&,YaTRsfuftonR%aj<i;+R:2k/O`%V8(tTE'Pn"\d^q-[:;UYC+:_oKuA#dNt<,^RK=[G!c8-%pOT1kaHkTVY=/hi:_WL-V:5'cBHa[`$=D)^:N/;7jP-8\UGPT,c[SWC][jn7b)-j%a*$m[OcF`4\@8O_=<U?!e<DUTCm?pIOD.>n[qWIsg\<N\^MCuYHn&JqX;QN29`[$dj#bA[FU@HEa4G27-0[mrR&UTIAT\]tk6<i&CsQq_kMDhaY3Alg48q7fkP?>hpU-9;R[&LO+P63e`7I`[Iqt_bT^aY7b-4XAUjWF*>Wh(=6%A+tA@Ul"%[VH-QN`7,4*XHrp8;Z_7Rd<CSG[oR=%@uQ?T=Pt2tcMS3L(70&)%9ueZ,SIUWTXf;X,Uu0!>Y)-]QI";ec@(T$AuB6$F&%[,![@X>:i=9q-q8&7hWm(CoZp?(2e!:)c0k-b?SK`?WE@R`Fte_^Mo-6)j,UT`F5a\L=>67KThh@PX'=SOl\M]#-2]c;bjb8eJ9L;F%FZ.sF8YTZJn$o6tMc3lmG(gLn)f*j,<L-&^>+o&5u$@*?7Q)3bqm3@>a'&Lcs5BFQ0R+-j,n7Rl:Z*:tAL;CP]_a*a;A,!A4,/"fYcAnXK)J>0"S[jn6?NC"Gak9]d04_4f>9i6NN,oa\_8Ma>u_d4]YNW=8]m%):^4mC=K6u4;Ke7uP8$`MTBWDi#)`H-;4Jh(sC,hK?Y;l.8LS?5OoW>V\'Wl,9r;"%?uC7Ufk1kX&j&_"4W"a9<;>rU6u%V>-LFE%^YH3(>SIU%0'A)p<WA/eZ*T;b,;U>_;KCF.Dt=4V;ko;Wl,<67J,m@T1<JN$`>eOJlk-d_'/KZ[o_pj+"o?)3"t2P,Xg<4RB'1Gk.2O\?EB:?X7B&6Y"&cuZ5)o*jl2,M.(G0SMU>3?6k)L!NMKpI\M/.TJ`_e"-IFo5%XAi>IXlqWUa0Xck;cED1Ej)KPTID8_HskJI=H)P4CHL8W:H=J\Yr6WM6%AW\WFp,e\EMYmUl?7P*9<,%5nmQ:n0pCYfYSluHfglouZ%,)R2P%uAW.G^kocge2/!IFlMNh_AHjQ]H4co_3[m>UpL/q6J%gEG9ubAk#Qn7M&qK%Pgn<\;&&CX*>lY<4$h?m\r&<Rrc<a=50:iC[5"c.c*$P_c3ic+=(@r5fDpiO8-BUT3V_R=d]*nnOb4%i3[q2O-)OU@)9m2u3H@e,aa5#oFlB\E"j%bn4qMM?"9=Yu4=gl]T8Kq9:uG2q5+P57Y+VT&h[cnt*\5IdkV-3(MX1gLYPARi1#Wo``k<kIRVBl/VC"cN.9eq.Q#qPMX:qnXp9)EiYY4I2Y,dnE@;\>D]u"8,4l%as0l'fBhC?r_P=IOe1gRNM7.sHCj;6M_;uUIRqm3A4ADdbd*\4phoP8gct+om.bY.!Zl<8GhkuPc-#@4=2W$t!<6?S?HAih0U2jaYfN`M<YK4?dnTF[C,W6pECd>uCX]3XUl'/emU:``6+2-U\pG6(b(EB/eQt.DG4UOXqtFh@0It(NTe__D9q@423R$EaX,_mn1l:B>],-0gTE).5e'u)^eHF59)@i5+X.BQ>A^MpF#3cNUfOJk'/N!44iT["VH2b3mhMY6Ti\+qSqM!Bd%`npgi:#$(]lqcoG`GkeSn%5\-@Sd&,Y^lFf-/;T$@`jD6s_cGk\l@M];ji+#IQXO3noJ_OZBJ]2<f`7`Ju*_'L,c9DQ_\TlrRs5)^:@=T%t[Ac;Z>FELT3DD3#:nc2RbO9*[3~>endstream
 endobj
 xref
-0 6
+0 10
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000212 00000 n 
-0000000338 00000 n 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000000992 00000 n 
+0000001051 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<<
+/ID 
+[<a9fe3ee5f36df6ef5da64ef9be536dba><a9fe3ee5f36df6ef5da64ef9be536dba>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
 startxref
-3440
+4448
 %%EOF

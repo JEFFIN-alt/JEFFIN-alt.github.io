@@ -1,56 +1,43 @@
-%PDF-1.4
-%xxxx ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%abcd
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 7 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+[ 5 0 R 6 0 R ]
 endobj
 5 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
-endobj
-6 0 obj
-<<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
->>
-endobj
-7 0 obj
-<<
-/Author (anonymous) /CreationDate (D:20261228164321+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261228164321+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Jeffin Mathew - Resume) /Trapped /False
->>
-endobj
-8 0 obj
-<<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
->>
-endobj
-9 0 obj
-<<
-/Length 9087
+/Length 9092
 >>
 stream
+q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .058824 .164706 .290196 rg
 n 0 751.1811 595.2756 90.70866 re f*
@@ -245,30 +232,362 @@ BT /F1 9.8 Tf 11.76 TL ET
 BT 1 0 0 1 42.51969 110.1532 Tm (Languages: English, Malayalam, Hindi | Soft Skills: Communication, Problem Solving, Teamwork, Leadership,) Tj T* ET
 BT 1 0 0 1 42.51969 95.65228 Tm (Adaptability) Tj T* ET
  
+
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/Length 499
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+40 139.8898 515 28 re
+f*
+0.1 0.1 0.1 rg
+BT
+/F1-0 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 42.5 157.8898 Tm
+(Python 101 for Data Science \055 IBM  \174  Data Science \046 Analytics \055 HP LIFE  \174  Python \046 AI \055 Microsoft Learn) Tj
+T*
+ET
+BT
+1 0 0 1 42.5 146.8898 Tm
+(System Design using Arduino \055 Neovent  \174  ML Internship Certificate \055 Neovent  \174  Introduction to Cloud \055 IBM SkillsBuild) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+7 0 obj
+<<
+/F1 8 0 R
+/F1-0 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261228164321\05300\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261228164321\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Jeffin Mathew \055 Resume)
+/Trapped /False
+>>
+endobj
+13 0 obj
+<<
+/Length 9591
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.058824 .164706 .290196 rg
+n 0 751.1811 595.2756 90.70866 re f*
+1 1 1 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 42.51969 796.5354 Tm (JEFFIN MATHEW) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.623529 .847059 .878431 rg
+BT 1 0 0 1 42.51969 779.5276 Tm (AI & Data Science Undergraduate  |  Building Practical AI Systems) Tj T* ET
+BT /F1 8.2 Tf 9.84 TL ET
+1 1 1 rg
+BT 1 0 0 1 42.51969 763.937 Tm (+91 9778381763  |  jeffinmathew453@gmail.com  |  linkedin.com/in/jeffin-mathew-496a82337) Tj T* ET
+BT 1 0 0 1 42.51969 754.0157 Tm (github.com/JEFFIN-alt  |  jeffin-alt.github.io  |  Sreekandapuram, Kannur, Kerala) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 728.5039 Tm (PROFILE) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 723.9685 m 552.7559 723.9685 l S
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 711.4961 Tm (Final-year B.Tech undergraduate in Artificial Intelligence & Data Science \(2027\) building practical AI systems: ML) Tj T* ET
+BT 1 0 0 1 42.51969 696.9951 Tm (forecasting for water management, a safety-first LLM personal assistant, computer vision, and sensor-based) Tj T* ET
+BT 1 0 0 1 42.51969 682.4942 Tm (predictive maintenance. Hands-on with Python, TensorFlow/Keras, scikit-learn, OpenCV, Flask and Streamlit.) Tj T* ET
+BT 1 0 0 1 42.51969 667.9933 Tm (Seeking AI/ML internship and entry-level opportunities to apply these skills to real-world problems.) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 650.6578 Tm (SKILLS) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 646.1223 m 552.7559 646.1223 l S
+.058824 .164706 .290196 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 633.6499 Tm (Languages & Tools:) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 138.9027 633.6499 Tm (Python, SQL, Git, GitHub, Jupyter, Google Colab, Streamlit, Flask) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 619.7601 Tm (Machine Learning:) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 131.8271 619.7601 Tm (Scikit-learn, Classification, Regression, Feature Engineering, Model Evaluation, Data) Tj T* ET
+BT 1 0 0 1 42.51969 605.8704 Tm (Preprocessing) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 591.9806 Tm (Deep Learning & CV:) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 142.7149 591.9806 Tm (TensorFlow, Keras, LSTM, LSTM Autoencoder, Neural Networks, OpenCV, Computer Vision) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 578.0908 Tm (Data & AI Apps:) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 119.2929 578.0908 Tm (Pandas, NumPy, EDA, LLM APIs \(Gemini, OpenRouter\), RAG, REST APIs) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 561.3664 Tm (INTERNSHIP EXPERIENCE) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 556.831 m 552.7559 556.831 l S
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 544.3586 Tm (Machine Learning Intern - Neovent Innovations, Kannur) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 499.3674 544.3586 Tm (Jun - Jul 2025) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 530.7523 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 530.7523 Tm (Completed a 4-week internship on core ML: data preprocessing, model implementation and practical AI) Tj T* ET
+BT 1 0 0 1 59.52756 516.8625 Tm (applications.) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 501.8389 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 501.8389 Tm (Applied supervised-learning workflows end-to-end - feature engineering to model evaluation - on industry) Tj T* ET
+BT 1 0 0 1 59.52756 487.9491 Tm (datasets.) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 472.9255 Tm (KEY PROJECTS) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 468.39 m 552.7559 468.39 l S
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 455.9176 Tm (AquaFlow - AI Multi-Reservoir Water Management) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 484.7389 455.9176 Tm (Final-Year Project) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 442.3113 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 442.3113 Tm (Decision-support prototype for four reservoirs: LSTM + GNN inflow forecasting and MPC-based release) Tj T* ET
+BT 1 0 0 1 59.52756 428.4215 Tm (decisions, with ESP32 sensors/servos and a live dashboard. Paper accepted at ICMOTARSS 2027.) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 413.3979 Tm (AEGIS - Local-First Personal AI Assistant) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 439.8589 413.3979 Tm (github.com/JEFFIN-alt/AEGIS) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 399.7916 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 399.7916 Tm (Personal assistant built on a proposal/approval safety architecture - the AI suggests, deterministic Python) Tj T* ET
+BT 1 0 0 1 59.52756 385.9019 Tm (decides. LLM APIs via OpenRouter, memory, reminders, web search; 400+ tests.) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 370.8782 Tm (Smart Attendance System) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 462.0439 370.8782 Tm (Python, OpenCV, LBPH) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 357.2719 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 357.2719 Tm (Face-recognition attendance using OpenCV LBPH for real-time webcam identification, with automated CSV) Tj T* ET
+BT 1 0 0 1 59.52756 343.3822 Tm (report generation eliminating manual entry.) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 328.3586 Tm (LSTM Multi-Sensor Motor Anomaly Detection) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 422.3829 328.3586 Tm (TensorFlow, Keras, Arduino, Flask) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 48.18898 314.7523 Tm (-) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 59.52756 314.7523 Tm (LSTM Autoencoder predictive-maintenance system on live accelerometer/gyro/temperature sensor data, with) Tj T* ET
+BT 1 0 0 1 59.52756 300.8625 Tm (Flask/Streamlit monitoring dashboards and hardware alerts.) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 285.8389 Tm (EDUCATION) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 281.3034 m 552.7559 281.3034 l S
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 268.831 Tm (B.Tech, Artificial Intelligence & Data Science) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 465.8264 268.831 Tm (2023 - 2027 \(Pursuing\)) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 255.2247 Tm (Vimal Jyothi Engineering College, Chemperi, Kannur, Kerala) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 237.8891 Tm (Higher Secondary \(Plus Two\) - 82.4%) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 507.3914 237.8891 Tm (2021 - 2023) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 224.2828 Tm (GVHSS Kurumathur) Tj T* ET
+.058824 .164706 .290196 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42.51969 206.9473 Tm (THSLC \(10th\) - 93%) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F3 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 507.3914 206.9473 Tm (2019 - 2021) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 193.341 Tm (Govt. Technical High School, Naduvil) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 176.0054 Tm (CERTIFICATIONS) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 171.47 m 552.7559 171.47 l S
+.266667 .266667 .266667 rg
+BT /F1 8.8 Tf 10.56 TL ET
+BT 1 0 0 1 42.51969 158.9975 Tm (Introduction to Cloud - IBM SkillsBuild - Python 101 for Data Science - IBM Skills Developer Network - C++ Programming - Sree) Tj T* ET
+BT 1 0 0 1 42.51969 144.4966 Tm (Shankaracharya Computer Center - ML Internship Certificate - Neovent Innovations) Tj T* ET
+.054902 .486275 .52549 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 42.51969 127.1611 Tm (LANGUAGES & SOFT SKILLS) Tj T* ET
+.054902 .486275 .52549 RG
+.8 w
+n 42.51969 122.6256 m 552.7559 122.6256 l S
+.266667 .266667 .266667 rg
+BT /F1 9.8 Tf 11.76 TL ET
+BT 1 0 0 1 42.51969 110.1532 Tm (Languages: English, Malayalam, Hindi | Soft Skills: Communication, Problem Solving, Teamwork, Leadership,) Tj T* ET
+BT 1 0 0 1 42.51969 95.65228 Tm (Adaptability) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+40 139.8898 515 28 re
+f*
+0.1 0.1 0.1 rg
+BT
+/F1-0 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 42.5 157.8898 Tm
+(Python 101 for Data Science \055 IBM  \174  Data Science \046 Analytics \055 HP LIFE  \174  Python \046 AI \055 Microsoft Learn) Tj
+T*
+ET
+BT
+1 0 0 1 42.5 146.8898 Tm
+(System Design using Arduino \055 Neovent  \174  ML Internship Certificate \055 Neovent  \174  Introduction to Cloud \055 IBM SkillsBuild) Tj
+T*
+ET
+Q
+
 endstream
 endobj
 xref
-0 10
+0 14
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000649 00000 n 
-0000000717 00000 n 
-0000000992 00000 n 
-0000001051 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000342 00000 n 
+0000000373 00000 n 
+0000009517 00000 n 
+0000010067 00000 n 
+0000010132 00000 n 
+0000010239 00000 n 
+0000010346 00000 n 
+0000010459 00000 n 
+0000010575 00000 n 
+0000010882 00000 n 
 trailer
 <<
-/ID 
-[<9a1aa83d3b202d533dc459afa6a2deaa><9a1aa83d3b202d533dc459afa6a2deaa>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 10
+/Size 14
+/Root 1 0 R
+/Info 12 0 R
+/ID [ <9a1aa83d3b202d533dc459afa6a2deaa> <9a1aa83d3b202d533dc459afa6a2deaa> ]
 >>
 startxref
-10189
+20526
 %%EOF
